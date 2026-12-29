@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="실시간 지하철">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#dbeafe"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#2563eb"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <circle cx="256" cy="256" r="198" fill="none" stroke="#38bdf8" stroke-opacity="0.16" stroke-width="16"/>
+  <!-- 선로 -->
+  <path d="M168 472 L212 408 M344 472 L300 408" stroke="#38bdf8" stroke-width="16" stroke-linecap="round"/>
+  <path d="M148 472 L364 472" stroke="#64748b" stroke-width="12" stroke-linecap="round" stroke-opacity="0.55"/>
+  <!-- 열차 전면 -->
+  <rect x="132" y="88" width="248" height="312" rx="60" fill="url(#body)"/>
+  <rect x="168" y="130" width="176" height="118" rx="28" fill="url(#glass)"/>
+  <rect x="190" y="152" width="56" height="26" rx="10" fill="#ffffff" opacity="0.4"/>
+  <circle cx="192" cy="318" r="20" fill="#0f172a"/>
+  <circle cx="320" cy="318" r="20" fill="#0f172a"/>
+  <circle cx="192" cy="318" r="9" fill="#fbbf24"/>
+  <circle cx="320" cy="318" r="9" fill="#fbbf24"/>
+  <rect x="206" y="352" width="100" height="14" rx="7" fill="#94a3b8"/>
+  <!-- 지하철 표지 원 -->
+  <circle cx="256" cy="54" r="20" fill="#38bdf8"/>
+  <circle cx="256" cy="54" r="8" fill="#0f172a"/>
+</svg>
